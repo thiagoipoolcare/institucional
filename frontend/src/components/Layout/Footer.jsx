@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Droplets, Mail, Phone, Facebook, Instagram, Linkedin } from 'lucide-react';
+import { Mail, Phone, Facebook, Instagram, Linkedin } from 'lucide-react';
 
 const Footer = () => {
   return (
