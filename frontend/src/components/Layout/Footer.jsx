@@ -9,14 +9,12 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="col-span-2 md:col-span-1">
-            <Link to="/" className="flex items-center space-x-3 mb-6">
-              <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-700 rounded-xl flex items-center justify-center">
-                <Droplets className="w-7 h-7 text-white" />
-              </div>
-              <div>
-                <span className="text-2xl font-bold text-white">iPoolCare</span>
-                <p className="text-xs text-orange-500 font-semibold">Gestão Técnica Inteligente</p>
-              </div>
+            <Link to="/" className="flex items-center mb-6">
+              <img 
+                src="https://ipoolcare.com/wp-content/uploads/2024/05/logo.png" 
+                alt="iPoolCare" 
+                className="h-16"
+              />
             </Link>
             <p className="text-gray-400 leading-relaxed">
               Tecnologia IoT para gestão inteligente de piscinas com monitoramento 24/7 e conformidade legal.
