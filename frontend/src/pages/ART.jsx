@@ -319,17 +319,321 @@ const ART = () => {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-24 bg-gradient-to-r from-blue-600 to-blue-800">
-        <div className="container mx-auto px-6 text-center">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-8">
-            Garanta conformidade legal com gestão técnica real
-          </h2>
-          <Link to="/contato">
-            <Button size="lg" className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-6 text-lg transition-all duration-300 hover:scale-105">
-              Solicite uma Proposta
-            </Button>
-          </Link>
+      {/* Comparative Section */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-6">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-4xl md:text-5xl font-bold text-center text-blue-600 mb-4">
+              Comparativo Estratégico
+            </h2>
+            <p className="text-xl text-center text-gray-600 mb-16">
+              ART Tradicional vs iPoolCare ART Inteligente
+            </p>
+            <div className="grid md:grid-cols-2 gap-8 mb-12">
+              {/* ART Tradicional */}
+              <Card className="bg-gray-50 border-2 border-gray-300">
+                <CardContent className="p-8">
+                  <h3 className="text-3xl font-bold text-gray-600 mb-8 text-center">ART Tradicional</h3>
+                  <div className="space-y-6">
+                    <div className="flex items-start space-x-4">
+                      <FileCheck className="w-8 h-8 text-gray-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-gray-500 uppercase mb-1">Modelo de Atuação</p>
+                        <p className="text-gray-700 font-semibold">Documento anual</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start space-x-4">
+                      <Users className="w-8 h-8 text-gray-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-gray-500 uppercase mb-1">Responsabilidade</p>
+                        <p className="text-gray-700 font-semibold">Responsabilidade passiva</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start space-x-4">
+                      <AlertTriangle className="w-8 h-8 text-gray-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-gray-500 uppercase mb-1">Supervisão</p>
+                        <p className="text-gray-700 font-semibold">Sem supervisão remota</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start space-x-4">
+                      <Users className="w-8 h-8 text-gray-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-gray-500 uppercase mb-1">Capacitação</p>
+                        <p className="text-gray-700 font-semibold">Sem capacitação da equipe</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start space-x-4">
+                      <AlertTriangle className="w-8 h-8 text-gray-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-gray-500 uppercase mb-1">Transparência</p>
+                        <p className="text-gray-700 font-semibold">Sem transparência</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start space-x-4">
+                      <AlertTriangle className="w-8 h-8 text-gray-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-gray-500 uppercase mb-1">Risco</p>
+                        <p className="text-gray-700 font-semibold">Risco operacional elevado</p>
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              {/* iPoolCare ART Inteligente */}
+              <Card className="bg-gradient-to-br from-blue-50 to-orange-50 border-2 border-blue-500">
+                <CardContent className="p-8">
+                  <h3 className="text-3xl font-bold text-orange-500 mb-8 text-center">iPoolCare ART Inteligente</h3>
+                  <div className="space-y-6">
+                    <div className="flex items-start space-x-4">
+                      <Activity className="w-8 h-8 text-orange-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-orange-600 uppercase mb-1">Modelo de Atuação</p>
+                        <p className="text-gray-800 font-semibold">Gestão técnica contínua</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start space-x-4">
+                      <Shield className="w-8 h-8 text-orange-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-orange-600 uppercase mb-1">Responsabilidade</p>
+                        <p className="text-gray-800 font-semibold">Monitoramento 24/7</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start space-x-4">
+                      <Smartphone className="w-8 h-8 text-orange-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-orange-600 uppercase mb-1">Supervisão</p>
+                        <p className="text-gray-800 font-semibold">Tecnologia IoT exclusiva</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start space-x-4">
+                      <Users className="w-8 h-8 text-orange-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-orange-600 uppercase mb-1">Capacitação</p>
+                        <p className="text-gray-800 font-semibold">Formação dos "Ninjas"</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start space-x-4">
+                      <FileCheck className="w-8 h-8 text-orange-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-orange-600 uppercase mb-1">Transparência</p>
+                        <p className="text-gray-800 font-semibold">Dados acessíveis aos usuários</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start space-x-4">
+                      <CheckCircle className="w-8 h-8 text-orange-500 flex-shrink-0 mt-1" />
+                      <div>
+                        <p className="text-sm text-orange-600 uppercase mb-1">Risco</p>
+                        <p className="text-gray-800 font-semibold">Risco mitigado</p>
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+            <div className="bg-blue-600 text-white p-8 rounded-2xl text-center">
+              <p className="text-xl md:text-2xl">
+                A ART tradicional protege formalmente.
+              </p>
+              <p className="text-xl md:text-2xl font-semibold mt-2">
+                A iPoolCare ART Inteligente protege <span className="text-orange-300">juridicamente</span>, <span className="text-orange-300">sanitariamente</span> e <span className="text-orange-300">operacionalmente</span>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Plans Section */}
+      <section className="py-24 bg-gradient-to-b from-blue-50 to-white">
+        <div className="container mx-auto px-6">
+          <div className="max-w-7xl mx-auto">
+            <div className="mb-12">
+              <h2 className="text-4xl md:text-5xl font-bold text-blue-600 mb-4">
+                Requisitos e Planos
+              </h2>
+              <p className="text-xl text-orange-500 font-semibold">Modelo de Precificação Mensal Recorrente</p>
+            </div>
+
+            <div className="grid lg:grid-cols-4 gap-8">
+              {/* Requisitos */}
+              <Card className="bg-white border-2 border-orange-500 lg:col-span-1">
+                <CardContent className="p-8">
+                  <h3 className="text-2xl font-bold text-blue-600 mb-6">Requisitos para Adesão</h3>
+                  
+                  <div className="mb-6">
+                    <h4 className="text-lg font-bold text-orange-500 mb-3">ESTRUTURA TÉCNICA</h4>
+                    <ul className="space-y-2">
+                      <li className="flex items-start">
+                        <CheckCircle className="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" />
+                        <span className="text-gray-700 text-sm">Casa de máquinas adequada</span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckCircle className="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" />
+                        <span className="text-gray-700 text-sm">Sistema de filtração funcional</span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckCircle className="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" />
+                        <span className="text-gray-700 text-sm">Automação básica de dosagem</span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckCircle className="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" />
+                        <span className="text-gray-700 text-sm">Internet estável</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div className="mb-6">
+                    <h4 className="text-lg font-bold text-orange-500 mb-3">CONDIÇÕES OPERACIONAIS</h4>
+                    <ul className="space-y-2">
+                      <li className="flex items-start">
+                        <CheckCircle className="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" />
+                        <span className="text-gray-700 text-sm">Reposição adequada de água</span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckCircle className="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" />
+                        <span className="text-gray-700 text-sm">Manutenção preventiva</span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckCircle className="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" />
+                        <span className="text-gray-700 text-sm">Colaborador responsável</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div>
+                    <h4 className="text-lg font-bold text-orange-500 mb-3">COMPROMISSO</h4>
+                    <ul className="space-y-2">
+                      <li className="flex items-start">
+                        <CheckCircle className="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" />
+                        <span className="text-gray-700 text-sm">Cumprimento de protocolos</span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckCircle className="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" />
+                        <span className="text-gray-700 text-sm">Permissão para auditorias</span>
+                      </li>
+                    </ul>
+                  </div>
+                </CardContent>
+              </Card>
+
+              {/* Plano Essencial */}
+              <Card className="bg-white border-2 border-blue-400 hover:border-blue-600 transition-all duration-300 hover:shadow-xl">
+                <CardContent className="p-8">
+                  <div className="flex justify-center mb-4">
+                    <div className="w-16 h-16 bg-gradient-to-br from-orange-400 to-orange-500 rounded-full flex items-center justify-center">
+                      <span className="text-3xl">🥉</span>
+                    </div>
+                  </div>
+                  <h3 className="text-3xl font-bold text-blue-600 mb-4 text-center">ESSENCIAL</h3>
+                  <p className="text-3xl font-bold text-center text-gray-800 mb-6">R$ 2.000 - 2.500</p>
+                  <ul className="space-y-3">
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-blue-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">ART + Monitoramento remoto</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-blue-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Relatório mensal</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-blue-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Treinamento inicial da equipe</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-blue-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">1 piscina</span>
+                    </li>
+                  </ul>
+                </CardContent>
+              </Card>
+
+              {/* Plano Avançado */}
+              <Card className="bg-white border-2 border-gray-400 hover:border-gray-600 transition-all duration-300 hover:shadow-xl">
+                <CardContent className="p-8">
+                  <div className="flex justify-center mb-4">
+                    <div className="w-16 h-16 bg-gradient-to-br from-gray-400 to-gray-500 rounded-full flex items-center justify-center">
+                      <span className="text-3xl">🥈</span>
+                    </div>
+                  </div>
+                  <h3 className="text-3xl font-bold text-gray-600 mb-4 text-center">AVANÇADO</h3>
+                  <p className="text-3xl font-bold text-center text-gray-800 mb-6">R$ 2.500 - 3.000</p>
+                  <ul className="space-y-3">
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-gray-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Tudo do Essencial +</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-gray-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Relatórios quinzenais</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-gray-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Acompanhamento técnico proativo</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-gray-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Reciclagem anual dos operadores</span>
+                    </li>
+                  </ul>
+                </CardContent>
+              </Card>
+
+              {/* Plano Premium */}
+              <Card className="bg-gradient-to-br from-yellow-50 to-orange-50 border-2 border-yellow-500 hover:border-yellow-600 transition-all duration-300 hover:shadow-xl transform hover:scale-105">
+                <CardContent className="p-8">
+                  <div className="flex justify-center mb-4">
+                    <div className="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-500 rounded-full flex items-center justify-center">
+                      <span className="text-3xl">👑</span>
+                    </div>
+                  </div>
+                  <h3 className="text-3xl font-bold text-yellow-600 mb-4 text-center">PREMIUM</h3>
+                  <p className="text-3xl font-bold text-center text-gray-800 mb-6">R$ 3.000 - 4.000</p>
+                  <ul className="space-y-3">
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-yellow-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Tudo do Avançado +</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-yellow-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Painel visível aos usuários</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-yellow-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Relatórios personalizados</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-yellow-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Treinamentos presenciais</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckCircle className="w-5 h-5 text-yellow-600 mr-3 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">Certificação "Ninja da Piscina"</span>
+                    </li>
+                  </ul>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Final CTA Section */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-6">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-4xl md:text-6xl font-bold text-blue-600 mb-8">
+              Vamos Transformar a Gestão da Sua Piscina?
+            </h2>
+            <p className="text-2xl text-gray-700 mb-12">
+              Garanta segurança jurídica, economia operacional e água saudável sempre.
+            </p>
+            <Link to="/contato">
+              <Button size="lg" className="bg-orange-500 hover:bg-orange-600 text-white px-12 py-8 text-2xl rounded-full transition-all duration-300 hover:scale-105 shadow-2xl">
+                Agende uma Avaliação
+              </Button>
+            </Link>
+          </div>
         </div>
       </section>
     </div>
