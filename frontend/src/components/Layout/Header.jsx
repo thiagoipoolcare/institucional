@@ -30,14 +30,12 @@ const Header = () => {
       <div className="container mx-auto px-6">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-3 group">
-            <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-700 rounded-xl flex items-center justify-center transform transition-transform duration-300 group-hover:scale-110">
-              <Droplets className="w-7 h-7 text-white" />
-            </div>
-            <div>
-              <span className="text-2xl font-bold text-blue-600">iPoolCare</span>
-              <p className="text-xs text-orange-500 font-semibold">Gestão Técnica Inteligente</p>
-            </div>
+          <Link to="/" className="flex items-center group">
+            <img 
+              src="https://ipoolcare.com/wp-content/uploads/2024/05/logo.png" 
+              alt="iPoolCare" 
+              className="h-16 transform transition-transform duration-300 group-hover:scale-105"
+            />
           </Link>
 
           {/* Desktop Navigation */}
